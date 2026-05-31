@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk"><ItemGroup><ProjectReference Include="src-deps/IAFahim.Graph.Flow/IAFahim.Graph.Flow.csproj" /><ProjectReference Include="src-deps/IAFahim.Graph.SCC/IAFahim.Graph.SCC.csproj" /><ProjectReference Include="src-deps/IAFahim.Graph.Bridges/IAFahim.Graph.Bridges.csproj" /></ItemGroup></Project>

@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/IAFahim.Graph/IAFahim.Graph.csproj" />
+  </Folder>
+  <Folder Name="/src/IAFahim.Graph/" />
+  <Folder Name="/src/IAFahim.Graph/src-deps/">
+    <Project Path="src/IAFahim.Graph/src-deps/IAFahim.Graph.Bridges/IAFahim.Graph.Bridges.csproj" />
+    <Project Path="src/IAFahim.Graph/src-deps/IAFahim.Graph.Flow/IAFahim.Graph.Flow.csproj" />
+    <Project Path="src/IAFahim.Graph/src-deps/IAFahim.Graph.SCC/IAFahim.Graph.SCC.csproj" />
+  </Folder>
+</Solution>
